@@ -1,4 +1,27 @@
 package StatePattern.VendingMachine;
 
-public class OutOfStockState {
+public class OutOfStockState implements State{
+
+    VendingMachine vendingMachine;
+
+    public OutOfStockState(VendingMachine vendingMachine) {
+        this.vendingMachine = vendingMachine;
+    }
+
+    @Override
+    public void insertCoin() {
+     System.out.println("Out of stock, please wait for restock");
+    }
+
+    @Override
+    public void selectProduct(String productCode, Integer amount) {
+        System.out.println("Out of stock, please wait for restock");
+    }
+
+    @Override
+    public void dispenseProduct(String productName, Integer quantity) {
+        System.out.println("Out of stock, please wait for restock");
+    }
+
+
 }

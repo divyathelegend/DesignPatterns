@@ -1,4 +1,4 @@
-package FactoryDesignPattern;
+package FactoryPattern;
 
 public class TransportFactory {
 
@@ -8,14 +8,11 @@ public class TransportFactory {
             return null;
         }
 
-        switch (transportType) {
-            case "CAR":
-                return new Car();
-            case "BUS":
-                return new Bus();
-            case "TRAIN":
-                return new Train();
-        }
-        return null;
+        return switch (transportType) {
+            case "CAR" -> new Car();
+            case "BUS" -> new Bus();
+            case "TRAIN" -> new Train();
+            default -> null;
+        };
     }
 }

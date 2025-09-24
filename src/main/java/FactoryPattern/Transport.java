@@ -1,4 +1,4 @@
-package FactoryDesignPattern;
+package FactoryPattern;
 
 public interface Transport {
 

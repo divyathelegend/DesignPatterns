@@ -1,3 +1,5 @@
+package SingletonPattern;
+
 public class SingletonClass {
 
     private SingletonClass instance;

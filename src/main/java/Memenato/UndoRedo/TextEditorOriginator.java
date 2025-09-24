@@ -1,4 +1,4 @@
-package memento.UndoRedo;
+package Memenato.UndoRedo;
 
 public class TextEditorOriginator {
 
@@ -15,6 +15,7 @@ public class TextEditorOriginator {
     public MementoClass save(){
         return new MementoClass(text);
     }
+
     public void restore(MementoClass memento){
         this.text = memento.getText();
         System.out.println("Restored to: " + text);

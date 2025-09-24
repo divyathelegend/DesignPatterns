@@ -1,4 +1,4 @@
-package FactoryDesignPattern;
+package FactoryPattern;
 
 public class Bus implements  Transport {
     @Override

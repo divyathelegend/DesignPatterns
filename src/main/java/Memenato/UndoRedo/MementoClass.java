@@ -1,4 +1,4 @@
-package memento.UndoRedo;
+package Memenato.UndoRedo;
 
 public class MementoClass {
     private String text;

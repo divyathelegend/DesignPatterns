@@ -1,4 +1,13 @@
 package AbstractFactoryPattern;
 
-public class WindowsFactory {
+public class WindowsFactory implements GUIFactory{
+    @Override
+    public Button createButton() {
+        return new WindowsButton();
+    }
+
+    @Override
+    public Checkbox createCheckbox() {
+        return new WindowsCheckBox();
+    }
 }
